@@ -1,4 +1,6 @@
-﻿  Window.cpp
+﻿  Precompiled.cpp
+  TimeUtil.cpp
+  Window.cpp
   WindowMessageHandler.cpp
   Generating Code...
   Core.vcxproj -> C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\Core.lib
