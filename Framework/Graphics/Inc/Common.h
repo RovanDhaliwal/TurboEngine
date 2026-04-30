@@ -2,7 +2,7 @@
 
 // external libraries
 #include "Core/Inc/Core.h"
-
+#include "Math/Inc/TMath.h"
 
 // directx11
 #include <d3d11_1.h>
@@ -18,7 +18,7 @@ template<class T>
 
 inline void SafeRelease(T*& ptr)
 {
-	if (ptr ! = nullptr)
+	if (ptr != nullptr)
 	{
 		ptr->Release();
 		ptr = nullptr;

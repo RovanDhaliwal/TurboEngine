@@ -144,6 +144,9 @@
     <ProjectReference Include="..\..\Framework\Core\Core.vcxproj">
       <Project>{19a41e05-ade0-43cb-b296-658d332114c5}</Project>
     </ProjectReference>
+    <ProjectReference Include="..\..\Framework\Graphics\Graphics.vcxproj">
+      <Project>{2841544d-2641-4a68-acc4-9092ad02283c}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\..\Framework\Input\Input.vcxproj">
       <Project>{3629f01a-6fed-42eb-b308-e9f7f1346eaf}</Project>
     </ProjectReference>

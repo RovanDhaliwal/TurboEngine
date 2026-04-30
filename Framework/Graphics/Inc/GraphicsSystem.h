@@ -1,5 +1,7 @@
 #pragma once
 
+#include "Color.h"
+
 namespace TurboEngine::Graphics
 {
 	class GraphicsSystem final
@@ -29,6 +31,7 @@ namespace TurboEngine::Graphics
 		void ResetRenderTarget();
 		void ResetViewport();
 
+		void SetClearColor(const Color& color);
 		void SetVsync(bool vSync);
 
 		uint32_t GetBackBufferWidth() const;
@@ -42,7 +45,7 @@ namespace TurboEngine::Graphics
 		static LRESULT CALLBACK GraphicsSystemMessageHandler(HWND win, UINT msg, WPARAM wParam, LPARAM lParam);
 
 		ID3D11Device* mD3DDevice = nullptr;
-		ID3D11DeviceContext* mD3DContext = nullptr;
+		ID3D11DeviceContext* mImmediateContext = nullptr;
 
 		IDXGISwapChain* mSwapChain = nullptr;
 		ID3D11RenderTargetView* mRenderTargetView = nullptr;
@@ -51,8 +54,9 @@ namespace TurboEngine::Graphics
 		ID3D11DepthStencilView* mDepthStencilView = nullptr;
 
 		DXGI_SWAP_CHAIN_DESC mSwapChainDesc = {};
-		D3D11_VIEWPORT mViewPort{};
+		D3D11_VIEWPORT mViewport{};
 
+		Color mClearColor = Colors::Black;
 		UINT mVSync = 1;
 	};
 }

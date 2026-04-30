@@ -5,6 +5,7 @@
 using namespace TurboEngine;
 using namespace TurboEngine::Core;
 using namespace TurboEngine::Input;
+using namespace TurboEngine::Graphics;
 
 void App::Run(const AppConfig& config)
 {
@@ -20,6 +21,7 @@ void App::Run(const AppConfig& config)
 		config.winHeight);
 	auto handle = myWindow.GetWindowHandle();
 	InputSystem::StaticInitialize(handle);
+	GraphicsSystem::StaticInitialize(handle, config.FullScreen);
 
 	// after intializing singletons, intialize current state
 	ASSERT(mCurrentState != nullptr, "App: need an app state to run");
@@ -59,11 +61,16 @@ void App::Run(const AppConfig& config)
 		mCurrentState->Update(deltaTime);
 
 		//render floaw
+		GraphicsSystem* gs = GraphicsSystem::Get();
+		gs->BeginRender();
+			mCurrentState->Render();
+		gs->EndRender();
 	}
 	// terminate active state first
 	mCurrentState->Terminate();
 	// for all system we build, shutdown all singletons
-	
+	GraphicsSystem::StaticTerminate();
+	InputSystem::StaticTerminate();
 	// close app
 	myWindow.Terminate();
 	LOG("App Ended");
