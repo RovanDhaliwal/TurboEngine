@@ -1,0 +1,12 @@
+#include <TurboEngine/Inc/TurboEngine.h>
+#include "ShapeStates.h"
+
+int WINAPI WinMain(HINSTANCE Instance, HINSTANCE, LPSTR, int)
+{
+	TurboEngine::AppConfig config;
+	config.appName = L"Hello Shapes";
+
+	TurboEngine::App& myApp = TurboEngine::MainApp();
+
+
+}
