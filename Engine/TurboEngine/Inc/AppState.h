@@ -7,7 +7,7 @@ namespace TurboEngine
 	{
 	public:
 		virtual ~AppState() = default;
-		virtual void Intiailize() {}
+		virtual void Initialize() {}
 		virtual void Terminate() {}
 		virtual void Update(float deltaTime) {}
 		virtual void Render() {}

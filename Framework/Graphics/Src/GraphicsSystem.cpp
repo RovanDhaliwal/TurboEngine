@@ -146,7 +146,11 @@ void GraphicsSystem::Resize(uint32_t width, uint32_t height)
 	// create render target
 	ID3D11Texture2D* backBuffer = nullptr;
 	hr = mSwapChain->GetBuffer(0, IID_PPV_ARGS(&backBuffer));
-	ASSERT(SUCCEEDED(hr), "GraphicsSystem: failed to create render target");
+	ASSERT(SUCCEEDED(hr), "GraphicsSystem: failed to get back buffer");
+
+	hr = mD3DDevice->CreateRenderTargetView(backBuffer, nullptr, &mRenderTargetView);
+	SafeRelease(backBuffer);
+	ASSERT(SUCCEEDED(hr), " GraphicsSystem: failed to create render target");
 
 	// create depth stencil buffer
 	D3D11_TEXTURE2D_DESC depthDesc = {};

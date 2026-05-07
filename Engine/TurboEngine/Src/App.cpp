@@ -25,7 +25,7 @@ void App::Run(const AppConfig& config)
 
 	// after intializing singletons, intialize current state
 	ASSERT(mCurrentState != nullptr, "App: need an app state to run");
-	mCurrentState->Intiailize();
+	mCurrentState->Initialize();
 
 	InputSystem* input = InputSystem::Get();
 	mRunning = true;
@@ -47,7 +47,7 @@ void App::Run(const AppConfig& config)
 		{
 			mCurrentState->Terminate();
 			mCurrentState = std::exchange(mNextState, nullptr);
-			mCurrentState->Intiailize();
+			mCurrentState->Initialize();
 		}
 
 		float deltaTime = TimeUtil::GetDeltaTime();

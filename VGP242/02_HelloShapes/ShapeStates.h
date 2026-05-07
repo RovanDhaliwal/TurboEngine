@@ -15,13 +15,20 @@ private:
 	struct Vertex
 	{
 		TurboEngine::Math::Vector3 position;
+		TurboEngine::Graphics::Color color;
 	};
-	using Vertices = std::vector<Vertex>;
+	using Vertices = std::vector<TurboEngine::Graphics::VertexPC>;
 	Vertices mVertices;
 
-	// info to pass to the graphics card
-	ID3D11Buffer* mVertexBuffer = nullptr;
-	ID3D11VertexShader* mVertexShader = nullptr;
-	ID3D11InputLayout* mInputLayout = nullptr;
-	ID3D11PixelShader* mPixelShader = nullptr;
+	TurboEngine::Graphics::MeshBuffer mMeshBuffer;
+	TurboEngine::Graphics::VertexShader mVertexShader;
+	TurboEngine::Graphics::PixelShader mPizelShader;
+};
+
+class QuadState : public ShapeStates
+{
+public:
+	void Update(float deltaTime);
+private:
+	void CreateShape();
 };

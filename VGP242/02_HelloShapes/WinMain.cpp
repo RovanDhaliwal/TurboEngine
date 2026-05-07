@@ -7,6 +7,8 @@ int WINAPI WinMain(HINSTANCE Instance, HINSTANCE, LPSTR, int)
 	config.appName = L"Hello Shapes";
 
 	TurboEngine::App& myApp = TurboEngine::MainApp();
-
+	myApp.AddState<ShapeStates>("ShapeState");
+	myApp.Run(config);
+	return 0;
 
 }

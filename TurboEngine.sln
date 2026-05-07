@@ -31,8 +31,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Assests", "Assests", "{A39E
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shaders", "Shaders", "{950AE95B-9D4C-4744-A831-74AB818083F9}"
 	ProjectSection(SolutionItems) = preProject
-		Assests\Shaders\DoColor.fx = Assests\Shaders\DoColor.fx
-		Assests\Shaders\DoSomething.fx = Assests\Shaders\DoSomething.fx
+		Assets\Shaders\DoColor.fx = Assets\Shaders\DoColor.fx
+		Assets\Shaders\DoSomething.fx = Assets\Shaders\DoSomething.fx
 	EndProjectSection
 EndProject
 Global

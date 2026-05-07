@@ -6,7 +6,7 @@ using namespace TurboEngine::Input;
 
 class MainState : public AppState
 {
-	void Intiailize() override
+	void Initialize() override
 	{
 		LOG("MainState: Initialize");
 		
@@ -26,7 +26,7 @@ class MainState : public AppState
 
 class GameState : public AppState
 {
-	void Intiailize() override
+	void Initialize() override
 	{
 		LOG("GameState: Intailize");
 		

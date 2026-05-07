@@ -1,5 +1,2 @@
-﻿  GraphicsSystem.cpp
-C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\GraphicsSystem.cpp(117,109): warning C4244: 'argument': conversion from 'float' to 'UINT8', possible loss of data
-  (compiling source file '/Src/GraphicsSystem.cpp')
-  
+﻿  VertexShader.cpp
   Graphics.vcxproj -> C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\Graphics.lib
