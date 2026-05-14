@@ -1,6 +1,6 @@
 #pragma once
 
-namespace TurboEngine::Math::Constsants
+namespace TurboEngine::Math::Constants
 {
 	constexpr float Pi = 3.1415926535f;
 	constexpr float HalfPi = Pi * 0.5f;

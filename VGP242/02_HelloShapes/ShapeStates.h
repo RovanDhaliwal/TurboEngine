@@ -9,20 +9,16 @@ public:
 	void Terminate() override;
 	void Update(float deltaTime) override;
 	void Render() override;
-private:
+protected:
 	virtual void CreateShape();
 
-	struct Vertex
-	{
-		TurboEngine::Math::Vector3 position;
-		TurboEngine::Graphics::Color color;
-	};
+	
 	using Vertices = std::vector<TurboEngine::Graphics::VertexPC>;
 	Vertices mVertices;
 
 	TurboEngine::Graphics::MeshBuffer mMeshBuffer;
 	TurboEngine::Graphics::VertexShader mVertexShader;
-	TurboEngine::Graphics::PixelShader mPizelShader;
+	TurboEngine::Graphics::PixelShader mPixelShader;
 };
 
 class QuadState : public ShapeStates

@@ -3,6 +3,9 @@ c:\users\rovan\documents\vgp242\turboengine\x64\debug\graphics.pdb
 c:\users\rovan\documents\vgp242\turboengine\x64\debug\graphics.idb
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\precompiled.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\graphicssystem.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\vertexshader.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\pixelshader.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\meshbuffer.obj
 c:\users\rovan\documents\vgp242\turboengine\x64\debug\graphics.lib
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\graphics.tlog\cl.command.1.tlog
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\graphics.tlog\cl.items.tlog

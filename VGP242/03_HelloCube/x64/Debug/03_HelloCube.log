@@ -1,0 +1,3 @@
+﻿  ShapeStates.cpp
+C:\Users\Rovan\Documents\VGP242\TurboEngine\VGP242\03_HelloCube\ShapeStates.cpp(16,75): warning C4267: 'argument': conversion from 'size_t' to 'uint32_t', possible loss of data
+  03_HelloCube.vcxproj -> C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\03_HelloCube.exe
