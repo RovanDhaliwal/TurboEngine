@@ -8,6 +8,8 @@
 #include "ConstantBuffer.h"
 #include "GraphicsSystem.h"
 #include "MeshBuffer.h"
+#include "MeshTypes.h"
+#include "MeshBuilder.h"
 #include "PixelShader.h"
 #include "VertexShader.h"
 #include "VertexTypes.h"

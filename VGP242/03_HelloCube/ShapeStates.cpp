@@ -86,8 +86,57 @@ void ShapeStates::Render()
 }
 void ShapeStates::CreateShape()
 {
-	mVertices.push_back({ {-0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Yellow} });
-	mVertices.push_back({ { 0.0f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Black} });
+	//mVertices.push_back({ {-0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Yellow} });
+	//mVertices.push_back({ { 0.0f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Black} });
+	//mVertices.push_back({ { 0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+
+	// Front Face
+	mVertices.push_back({ {-0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue}});
+	mVertices.push_back({ {-0.5f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+
+	mVertices.push_back({ {-0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
 	mVertices.push_back({ { 0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	// Back Face
+	mVertices.push_back({ {-0.5f, -0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ {-0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+										   
+	mVertices.push_back({ {-0.5f, -0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f, -0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	// Top Face
+	mVertices.push_back({ {-0.5f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ {-0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+
+	mVertices.push_back({ {-0.5f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	// Bottom Face
+	mVertices.push_back({ {-0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f, -0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ {-0.5f, -0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+								  
+	mVertices.push_back({ {-0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f, -0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	// Right Face
+	mVertices.push_back({ { 0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+
+	mVertices.push_back({ { 0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ { 0.5f, -0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	// Left Face
+	mVertices.push_back({ {-0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ {-0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ {-0.5f,  0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+
+	mVertices.push_back({ {-0.5f, -0.5f, 0.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ {-0.5f, -0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
+	mVertices.push_back({ {-0.5f,  0.5f, 1.0f}, {TurboEngine::Graphics::Colors::Blue} });
 }
 
