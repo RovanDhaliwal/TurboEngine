@@ -9,6 +9,7 @@ namespace TurboEngine::Graphics
 	public:
 		static MeshPC CreateVertexCubePC(float size, const Color& color);
 		static MeshPC CreateCubePC(float size);
+		static MeshPX CreateCubePX(float size);
 
 		// rectangle
 		static MeshPC CreateRectanglePC(float width, float height, float depth);

@@ -22,6 +22,7 @@ void App::Run(const AppConfig& config)
 	auto handle = myWindow.GetWindowHandle();
 	InputSystem::StaticInitialize(handle);
 	GraphicsSystem::StaticInitialize(handle, config.FullScreen);
+	TextureManager::StaticInitialize(L"../../Assets/Textures");
 
 	// after intializing singletons, intialize current state
 	ASSERT(mCurrentState != nullptr, "App: need an app state to run");
@@ -69,6 +70,7 @@ void App::Run(const AppConfig& config)
 	// terminate active state first
 	mCurrentState->Terminate();
 	// for all system we build, shutdown all singletons
+	TextureManager::StaticTerminate();
 	GraphicsSystem::StaticTerminate();
 	InputSystem::StaticTerminate();
 	// close app

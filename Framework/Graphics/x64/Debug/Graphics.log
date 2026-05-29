@@ -1,5 +1,2 @@
-﻿  MeshBuilder.cpp
-C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\MeshBuilder.cpp(228,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
-  (compiling source file '/Src/MeshBuilder.cpp')
-  
+﻿  TextureManager.cpp
   Graphics.vcxproj -> C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\Graphics.lib

@@ -5,4 +5,7 @@ C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\MeshBuffer.cp
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\MeshBuilder.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\MeshBuilder.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\PixelShader.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\PixelShader.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\Precompiled.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\Precompiled.obj
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\Sampler.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\Sampler.obj
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\Texture.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\Texture.obj
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\TextureManager.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\TextureManager.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\VertexShader.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\VertexShader.obj
