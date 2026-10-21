@@ -10,6 +10,7 @@ namespace TurboEngine
 		std::wstring appName = L"AppNAme";
 		uint32_t winWidth = 1200;
 		uint32_t winHeight = 800;
+		uint32_t maVertexCount = 10000;
 		bool FullScreen = false;
 
 	};

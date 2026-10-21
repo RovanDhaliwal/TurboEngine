@@ -23,6 +23,8 @@ void App::Run(const AppConfig& config)
 	InputSystem::StaticInitialize(handle);
 	GraphicsSystem::StaticInitialize(handle, config.FullScreen);
 	TextureManager::StaticInitialize(L"../../Assets/Textures");
+	DebugUI::StaticInitialize(handle, false, true);
+	SimpleDraw::StaticInitialize(config.maVertexCount);
 
 	// after intializing singletons, intialize current state
 	ASSERT(mCurrentState != nullptr, "App: need an app state to run");
@@ -65,6 +67,9 @@ void App::Run(const AppConfig& config)
 		GraphicsSystem* gs = GraphicsSystem::Get();
 		gs->BeginRender();
 			mCurrentState->Render();
+			DebugUI::BeginDraw();
+				mCurrentState->DebugUI();
+			DebugUI::EndDraw();
 		gs->EndRender();
 	}
 	// terminate active state first
@@ -73,6 +78,8 @@ void App::Run(const AppConfig& config)
 	TextureManager::StaticTerminate();
 	GraphicsSystem::StaticTerminate();
 	InputSystem::StaticTerminate();
+	DebugUI::StaticTerminate();
+	SimpleDraw::Terminate();
 	// close app
 	myWindow.Terminate();
 	LOG("App Ended");

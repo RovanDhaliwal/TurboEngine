@@ -1,2 +1,13 @@
-﻿  TextureManager.cpp
-  Graphics.vcxproj -> C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\Graphics.lib
+﻿  RenderTarget.cpp
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\RenderTarget.cpp(45,23): error C2664: 'HRESULT ID3D11Device::CreateBuffer(const D3D11_BUFFER_DESC *,const D3D11_SUBRESOURCE_DATA *,ID3D11Buffer **)': cannot convert argument 1 from 'D3D11_TEXTURE2D_DESC *' to 'const D3D11_BUFFER_DESC *'
+  (compiling source file '/Src/RenderTarget.cpp')
+      C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\RenderTarget.cpp(45,36):
+      Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\d3d11.h(14147,43):
+      see declaration of 'ID3D11Device::CreateBuffer'
+      C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\RenderTarget.cpp(45,23):
+      while trying to match the argument list '(D3D11_TEXTURE2D_DESC *, nullptr, ID3D11Texture2D **)'
+  
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\RenderTarget.cpp(84,77): warning C4244: 'argument': conversion from 'float' to 'UINT8', possible loss of data
+  (compiling source file '/Src/RenderTarget.cpp')
+  

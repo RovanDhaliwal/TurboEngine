@@ -31,10 +31,12 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Assests", "Assests", "{A39E
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shaders", "Shaders", "{950AE95B-9D4C-4744-A831-74AB818083F9}"
 	ProjectSection(SolutionItems) = preProject
+		Assets\Shaders\CellShader.fx = Assets\Shaders\CellShader.fx
 		Assets\Shaders\DoColor.fx = Assets\Shaders\DoColor.fx
 		Assets\Shaders\DoSomething.fx = Assets\Shaders\DoSomething.fx
 		Assets\Shaders\DoTexture.fx = Assets\Shaders\DoTexture.fx
 		Assets\Shaders\DoTransform.fx = Assets\Shaders\DoTransform.fx
+		Assets\Shaders\Standard.fx = Assets\Shaders\Standard.fx
 	EndProjectSection
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "03_HelloCube", "VGP242\03_HelloCube\03_HelloCube.vcxproj", "{3AC9E5EE-9A60-44CA-955C-DBB33DCDB477}"
@@ -42,6 +44,16 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "04_HelloMeshBuilder", "VGP242\04_HelloMeshBuilder\04_HelloMeshBuilder.vcxproj", "{4A291B18-51D8-428B-9551-E3F416F44B5F}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "05_HelloTextureMeshBuilder", "VGP242\05_HelloTextureMeshBuilder\05_HelloTextureMeshBuilder.vcxproj", "{5718D66C-D320-43A7-A5A3-02BB78B87D0B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ImGui", "External\ImGui\ImGui.vcxproj", "{52D656A2-A2F4-4C54-A3C7-653427BED1E8}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "06_HelloDebug", "VGP242\06_HelloDebug\06_HelloDebug.vcxproj", "{0AE700BB-4BC2-4673-8969-267B06D745CB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "07_HelloSolarSystem", "VGP242\07_HelloSolarSystem\07_HelloSolarSystem.vcxproj", "{CBF5302F-6A10-46F6-A18C-7E541D5DA913}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "VGP330", "VGP330", "{D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "01_HelloLighting", "VGP330\01_HelloLighting\01_HelloLighting.vcxproj", "{022B9957-CFFB-4C73-80B5-3DF764A02A4A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -139,6 +151,38 @@ Global
 		{5718D66C-D320-43A7-A5A3-02BB78B87D0B}.Release|x64.Build.0 = Release|x64
 		{5718D66C-D320-43A7-A5A3-02BB78B87D0B}.Release|x86.ActiveCfg = Release|Win32
 		{5718D66C-D320-43A7-A5A3-02BB78B87D0B}.Release|x86.Build.0 = Release|Win32
+		{52D656A2-A2F4-4C54-A3C7-653427BED1E8}.Debug|x64.ActiveCfg = Debug|x64
+		{52D656A2-A2F4-4C54-A3C7-653427BED1E8}.Debug|x64.Build.0 = Debug|x64
+		{52D656A2-A2F4-4C54-A3C7-653427BED1E8}.Debug|x86.ActiveCfg = Debug|Win32
+		{52D656A2-A2F4-4C54-A3C7-653427BED1E8}.Debug|x86.Build.0 = Debug|Win32
+		{52D656A2-A2F4-4C54-A3C7-653427BED1E8}.Release|x64.ActiveCfg = Release|x64
+		{52D656A2-A2F4-4C54-A3C7-653427BED1E8}.Release|x64.Build.0 = Release|x64
+		{52D656A2-A2F4-4C54-A3C7-653427BED1E8}.Release|x86.ActiveCfg = Release|Win32
+		{52D656A2-A2F4-4C54-A3C7-653427BED1E8}.Release|x86.Build.0 = Release|Win32
+		{0AE700BB-4BC2-4673-8969-267B06D745CB}.Debug|x64.ActiveCfg = Debug|x64
+		{0AE700BB-4BC2-4673-8969-267B06D745CB}.Debug|x64.Build.0 = Debug|x64
+		{0AE700BB-4BC2-4673-8969-267B06D745CB}.Debug|x86.ActiveCfg = Debug|Win32
+		{0AE700BB-4BC2-4673-8969-267B06D745CB}.Debug|x86.Build.0 = Debug|Win32
+		{0AE700BB-4BC2-4673-8969-267B06D745CB}.Release|x64.ActiveCfg = Release|x64
+		{0AE700BB-4BC2-4673-8969-267B06D745CB}.Release|x64.Build.0 = Release|x64
+		{0AE700BB-4BC2-4673-8969-267B06D745CB}.Release|x86.ActiveCfg = Release|Win32
+		{0AE700BB-4BC2-4673-8969-267B06D745CB}.Release|x86.Build.0 = Release|Win32
+		{CBF5302F-6A10-46F6-A18C-7E541D5DA913}.Debug|x64.ActiveCfg = Debug|x64
+		{CBF5302F-6A10-46F6-A18C-7E541D5DA913}.Debug|x64.Build.0 = Debug|x64
+		{CBF5302F-6A10-46F6-A18C-7E541D5DA913}.Debug|x86.ActiveCfg = Debug|Win32
+		{CBF5302F-6A10-46F6-A18C-7E541D5DA913}.Debug|x86.Build.0 = Debug|Win32
+		{CBF5302F-6A10-46F6-A18C-7E541D5DA913}.Release|x64.ActiveCfg = Release|x64
+		{CBF5302F-6A10-46F6-A18C-7E541D5DA913}.Release|x64.Build.0 = Release|x64
+		{CBF5302F-6A10-46F6-A18C-7E541D5DA913}.Release|x86.ActiveCfg = Release|Win32
+		{CBF5302F-6A10-46F6-A18C-7E541D5DA913}.Release|x86.Build.0 = Release|Win32
+		{022B9957-CFFB-4C73-80B5-3DF764A02A4A}.Debug|x64.ActiveCfg = Debug|x64
+		{022B9957-CFFB-4C73-80B5-3DF764A02A4A}.Debug|x64.Build.0 = Debug|x64
+		{022B9957-CFFB-4C73-80B5-3DF764A02A4A}.Debug|x86.ActiveCfg = Debug|Win32
+		{022B9957-CFFB-4C73-80B5-3DF764A02A4A}.Debug|x86.Build.0 = Debug|Win32
+		{022B9957-CFFB-4C73-80B5-3DF764A02A4A}.Release|x64.ActiveCfg = Release|x64
+		{022B9957-CFFB-4C73-80B5-3DF764A02A4A}.Release|x64.Build.0 = Release|x64
+		{022B9957-CFFB-4C73-80B5-3DF764A02A4A}.Release|x86.ActiveCfg = Release|Win32
+		{022B9957-CFFB-4C73-80B5-3DF764A02A4A}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -156,6 +200,10 @@ Global
 		{3AC9E5EE-9A60-44CA-955C-DBB33DCDB477} = {53D81353-D9E5-4D73-B7D8-4F25F9BBD371}
 		{4A291B18-51D8-428B-9551-E3F416F44B5F} = {53D81353-D9E5-4D73-B7D8-4F25F9BBD371}
 		{5718D66C-D320-43A7-A5A3-02BB78B87D0B} = {53D81353-D9E5-4D73-B7D8-4F25F9BBD371}
+		{52D656A2-A2F4-4C54-A3C7-653427BED1E8} = {3E38D6A3-A7A2-4095-B439-94A030186D43}
+		{0AE700BB-4BC2-4673-8969-267B06D745CB} = {53D81353-D9E5-4D73-B7D8-4F25F9BBD371}
+		{CBF5302F-6A10-46F6-A18C-7E541D5DA913} = {53D81353-D9E5-4D73-B7D8-4F25F9BBD371}
+		{022B9957-CFFB-4C73-80B5-3DF764A02A4A} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E55777ED-DF71-4265-B889-BB1C61C80990}

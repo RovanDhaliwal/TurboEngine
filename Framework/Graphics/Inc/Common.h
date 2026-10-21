@@ -14,6 +14,9 @@
 #pragma comment (lib, "d3dcompiler.lib")
 #pragma comment (lib, "dxguid.lib")
 
+// imgui
+#include <ImGui/Inc/imgui.h>
+
 template<class T>
 
 inline void SafeRelease(T*& ptr)
