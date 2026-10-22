@@ -17,6 +17,7 @@ private:
 	TurboEngine::Graphics::DirectionalLight mDirectionalLight;
     TurboEngine::Graphics::StandardEffect mStandardEffect;
     TurboEngine::Graphics::StandardEffect mStandardEffectCell;
+	TurboEngine::Graphics::RenderTarget mRenderTarget;
 
     TurboEngine::Graphics::RenderObject mRenderObject;
     TurboEngine::Graphics::RenderObject mRockRenderObject;

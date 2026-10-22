@@ -39,3 +39,4 @@
 /Release/
 */Debug/
 */Release/
+!External/assimp-5.2.5/**

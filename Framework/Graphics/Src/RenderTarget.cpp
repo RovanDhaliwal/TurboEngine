@@ -26,6 +26,10 @@ RenderTarget::~RenderTarget()
 	ASSERT(mRenderTargetView == nullptr && mDepthStencilView == nullptr, "RenderTarget: must call terminate");
 }
 
+void RenderTarget::Initialize(const std::filesystem::path& fileName)
+{
+
+}
 void RenderTarget::Initialize(uint32_t width, uint32_t height, Format format)
 {
 	D3D11_TEXTURE2D_DESC desc{};
@@ -35,6 +39,7 @@ void RenderTarget::Initialize(uint32_t width, uint32_t height, Format format)
 	desc.ArraySize = 1;
 	desc.Format = GetDXGIFormat(format);
 	desc.SampleDesc.Count = 1;
+	desc.SampleDesc.Quality = 0;
 	desc.Usage = D3D11_USAGE_DEFAULT;
 	desc.BindFlags = D3D11_BIND_RENDER_TARGET | D3D11_BIND_SHADER_RESOURCE;
 	desc.CPUAccessFlags = 0;
@@ -42,7 +47,7 @@ void RenderTarget::Initialize(uint32_t width, uint32_t height, Format format)
 
 	auto device = GraphicsSystem::Get()->GetDevice();
 	ID3D11Texture2D* texture = nullptr;
-	HRESULT hr = device->CreateBuffer(&desc, nullptr, &texture);
+	HRESULT hr = device->CreateTexture2D(&desc, nullptr, &texture);
 	ASSERT(SUCCEEDED(hr), "RenderTarget: failed to create texture");
 
 	hr = device->CreateShaderResourceView(texture, nullptr, &mShaderResourceView);

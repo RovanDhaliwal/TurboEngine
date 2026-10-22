@@ -1,0 +1,6 @@
+﻿  Main.cpp
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Tools\ModelImporter\Main.cpp(36,21): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+Main.obj : error LNK2019: unresolved external symbol "void __cdecl TurboEngine::Graphics::ModelIO::SaveModel(class std::filesystem::path,struct TurboEngine::Graphics::Model const &)" (?SaveModel@ModelIO@Graphics@TurboEngine@@YAXVpath@filesystem@std@@AEBUModel@23@@Z) referenced in function main
+Main.obj : error LNK2001: unresolved external symbol "public: static struct TurboEngine::Math::Vector2 const TurboEngine::Math::Vector2::Zero" (?Zero@Vector2@Math@TurboEngine@@2U123@B)
+Main.obj : error LNK2001: unresolved external symbol "public: static struct TurboEngine::Math::Vector3 const TurboEngine::Math::Vector3::Zero" (?Zero@Vector3@Math@TurboEngine@@2U123@B)
+C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\ModelImporter.exe : fatal error LNK1120: 3 unresolved externals

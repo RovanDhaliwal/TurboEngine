@@ -48,9 +48,14 @@ void GameState::Initialize()
 	mStandardEffectCell.Initialize(shaderPath);
 	mStandardEffectCell.SetCamera(mCamera);
 	mStandardEffectCell.SetDirectionalLight(mDirectionalLight);
+
+	// Initialize render target
+	const uint32_t size = 512;
+	mRenderTarget.Initialize(size, size, RenderTarget::Format::RGBA_U8);
 }
 void GameState::Terminate()
 {
+	mRenderTarget.Terminate();
 	mStandardEffectCell.Terminate();
 	mStandardEffect.Terminate();
 	mRenderObject.Terminate();
@@ -83,6 +88,15 @@ void GameState::Render()
 			mStandardEffect.Render(mBbRenderObject);
 		mStandardEffect.End();
 	}
+
+	mRenderTarget.BeginRender();
+		mStandardEffect.Begin();
+			mStandardEffect.Render(mRenderObject);
+			mStandardEffect.Render(mRockRenderObject);
+			mStandardEffect.Render(mBbRenderObject);
+		mStandardEffect.End();
+	mRenderTarget.EndRender();
+		
 }
 void GameState::DebugUI()
 {
@@ -107,6 +121,13 @@ void GameState::DebugUI()
 		ImGui::ColorEdit4("Specular##Material", &mRenderObject.material.Specular.r);
 		ImGui::DragFloat("Shininess##Material", &mRenderObject.material.shiniess, 0.1f, 0.0f, 1000.0f);
 	}
+	ImGui::Image(
+		mRenderTarget.GetRawData(),
+		{128, 128},
+		{0,0},
+		{1,1},
+		{1,1,1,1},
+		{1,1,1,1});
 	ImGui::Checkbox("Use Cell Shading", &mUseCellShading);
 	if (mUseCellShading)
 	{
