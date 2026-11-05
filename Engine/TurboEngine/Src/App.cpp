@@ -23,6 +23,7 @@ void App::Run(const AppConfig& config)
 	InputSystem::StaticInitialize(handle);
 	GraphicsSystem::StaticInitialize(handle, config.FullScreen);
 	TextureManager::StaticInitialize(L"../../Assets/Textures");
+	ModelManager::StaticInitialize(L"../../Assets/Models");
 	DebugUI::StaticInitialize(handle, false, true);
 	SimpleDraw::StaticInitialize(config.maVertexCount);
 
@@ -75,6 +76,7 @@ void App::Run(const AppConfig& config)
 	// terminate active state first
 	mCurrentState->Terminate();
 	// for all system we build, shutdown all singletons
+	ModelManager::StaticTerminate();
 	TextureManager::StaticTerminate();
 	GraphicsSystem::StaticTerminate();
 	InputSystem::StaticTerminate();

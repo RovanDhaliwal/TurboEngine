@@ -5,9 +5,14 @@ c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\precomp
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\vertexshader.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\texturemanager.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\texture.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\standardeffect.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\simpledraw.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\sampler.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\rendertarget.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\renderobject.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\pixelshader.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\modelmanager.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\modelio.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\meshbuilder.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\meshbuffer.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\graphicssystem.obj

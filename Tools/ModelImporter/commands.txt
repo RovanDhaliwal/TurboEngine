@@ -1,0 +1,3 @@
+-scale 0.01 ../../Assets/Models/Character01/Paladin.fbx ../../Assets/Models/Character01/Paladin.Model
+-scale 0.01 ../../Assets/Models/Character02/Mutant.fbx ../../Assets/Models/Character02/Mutant.Model
+-scale 0.01 ../../Assets/Models/Character03/Doozy.fbx ../../Assets/Models/Character03/Doozy.Model

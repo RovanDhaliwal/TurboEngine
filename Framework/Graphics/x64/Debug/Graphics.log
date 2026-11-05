@@ -1,5 +1,2 @@
-﻿  RenderTarget.cpp
-C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\RenderTarget.cpp(89,77): warning C4244: 'argument': conversion from 'float' to 'UINT8', possible loss of data
-  (compiling source file '/Src/RenderTarget.cpp')
-  
+﻿  Texture.cpp
   Graphics.vcxproj -> C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\Graphics.lib

@@ -4,6 +4,7 @@
 #include "Transform.h"
 #include "Material.h"
 #include "TextureManager.h"
+#include "ModelManager.h"
 
 
 namespace TurboEngine::Graphics
@@ -20,5 +21,18 @@ namespace TurboEngine::Graphics
 		TextureId specMapId;    // specular texture of the object
 		TextureId normMapId;    // normal texture of the object
 		TextureId bumpMapId;    // bump texture adds geometry offsets to objects
+	};
+
+	class RenderGroup
+	{
+	public:
+		void Initialize(const std::filesystem::path& modelFilePath);
+		void Initialize(const Model& model);
+		void Terminate();
+
+		ModelId modelId;
+		Transform transform;
+		std::vector<RenderObject> renderObjects;
+
 	};
 }
