@@ -115,6 +115,6 @@ float4 PS(VS_OUTPUT input) : SV_Target
     
     float4 diffuseColor = (useDiffuseMap) ? diffuseMap.Sample(textureSampler, input.texCoord) : 1.0f;
     float4 specularColor = (useSpecMap) ? specMap.Sample(textureSampler, input.texCoord).r : 1.0f;
-    float4 finalColor = (emmissive + ambient + diffuse) * diffuseColor + (specular);
+    float4 finalColor = (emmissive + ambient + diffuse) * diffuseColor + (specular * specularColor);
     return finalColor;
 }

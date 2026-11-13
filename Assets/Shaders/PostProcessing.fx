@@ -1,0 +1,102 @@
+cbuffer PostProcessingBuffer : register(b0)
+{
+    int mode;
+    float param0;
+    float param1;
+    float param2;
+};
+
+Texture2D textureMap0 : register(t0);
+Texture2D textureMap1 : register(t1);
+Texture2D textureMap2 : register(t2);
+Texture2D textureMap3 : register(t3);
+
+SamplerState TextureSampler : register(s0);
+
+struct VS_INPUT
+{
+    float3 position : POSITION;
+    float2 texCoord : TEXCOORD;
+};
+
+struct VS_OUTPUT
+{
+    float4 position : SV_POSITION;
+    float2 texCoord : TEXCOORD;
+};
+
+VS_OUTPUT VS(VS_INPUT input)
+{
+    VS_OUTPUT output;
+    output.position = float4(input.position, 1.0f);
+    output.texCoord = input.texCoord;
+    return output;
+}
+float4 PS(VS_OUTPUT input) : SV_Target
+{
+    float4 finalColor = 0.0f;
+    if (mode == 0)
+    {
+        finalColor = textureMap0.Sample(TextureSampler, input.texCoord);
+    }
+    else if (mode == 1) // monochrome
+    {
+        float4 color = textureMap0.Sample(TextureSampler, input.texCoord);
+        finalColor = (color.r + color.g + color.b) / 3.0f;
+    }
+    else if (mode == 2) // invert
+    {
+        float4 color = textureMap0.Sample(TextureSampler, input.texCoord);
+        finalColor = 1.0f - color;
+    }
+    else if (mode == 3) // mirror
+    {
+        float2 texCoord = input.texCoord;
+        texCoord.x += param0;
+        texCoord.y += param1;
+        finalColor = textureMap0.Sample(TextureSampler, texCoord);
+    }
+    else if(mode == 4) // blur
+    {
+        float u = input.texCoord.x;
+        float v = input.texCoord.y;
+        finalColor = 
+        textureMap0.Sample(TextureSampler, float2(u, v))
+        + textureMap0.Sample(TextureSampler, float2(u + param0, v))
+        + textureMap0.Sample(TextureSampler, float2(u - param0, v))
+        + textureMap0.Sample(TextureSampler, float2(u, v + param1))
+        + textureMap0.Sample(TextureSampler, float2(u, v - param1));
+        + textureMap0.Sample(TextureSampler, float2(u + param0, v + param1))
+        + textureMap0.Sample(TextureSampler, float2(u - param0, v + param1))
+        + textureMap0.Sample(TextureSampler, float2(u + param0, v - param1))
+        + textureMap0.Sample(TextureSampler, float2(u - param0, v - param1));
+        finalColor *= 0.12f;
+    }
+    else if (mode == 5) // combine2
+    {
+        float4 color0 = textureMap0.Sample(TextureSampler, input.texCoord);
+        float4 color1 = textureMap1.Sample(TextureSampler, input.texCoord);
+        color0.a *= param0;
+        finalColor = (color0 * (1.0f - color1.a)) + (color1 * color1.a);
+    }
+    else if (mode == 6) // motion blur
+    {
+        
+    }
+    else if (mode == 7) // chromatic aberration
+    {
+        float2 distortion = float2(param0, param1);
+        float4 redChannel = textureMap0.Sample(TextureSampler, input.texCoord + distortion.x *input.texCoord);
+        float4 greenChannel = textureMap0.Sample(TextureSampler, input.texCoord);
+        float4 blueChannel = textureMap0.Sample(TextureSampler, input.texCoord + distortion.y * input.texCoord);
+        finalColor = float4(redChannel.r, greenChannel.g, blueChannel.b, 1.0f);
+    }
+    else if(mode == 8) // wave
+    {
+        float waveValue = input.texCoord.x * (3.14159f * param1);
+        float2 texCoord = input.texCoord;
+        texCoord.y += sin(waveValue) * param0;
+        finalColor = textureMap0.Sample(TextureSampler, texCoord);
+    }
+    return finalColor;
+}

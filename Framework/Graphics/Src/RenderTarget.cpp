@@ -58,6 +58,17 @@ void RenderTarget::Initialize(uint32_t width, uint32_t height, Format format)
 
 	SafeRelease(texture);
 
+
+	desc.Format = DXGI_FORMAT_D24_UNORM_S8_UINT;
+	desc.BindFlags = D3D11_BIND_DEPTH_STENCIL;
+	hr = device->CreateTexture2D(&desc, nullptr, &texture);
+	ASSERT(SUCCEEDED(hr), "Failed to create depth stencil texture for render target.");
+
+	hr = device->CreateDepthStencilView(texture, nullptr, &mDepthStencilView);
+	ASSERT(SUCCEEDED(hr), "Failed to create depth stencil view for render target.");
+
+	SafeRelease(texture);
+
 	mViewport.TopLeftX = 0.0f;
 	mViewport.TopLeftY = 0.0f;
 	mViewport.Width = static_cast<float>(width);

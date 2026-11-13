@@ -36,6 +36,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shaders", "Shaders", "{950A
 		Assets\Shaders\DoSomething.fx = Assets\Shaders\DoSomething.fx
 		Assets\Shaders\DoTexture.fx = Assets\Shaders\DoTexture.fx
 		Assets\Shaders\DoTransform.fx = Assets\Shaders\DoTransform.fx
+		Assets\Shaders\PostProcessing.fx = Assets\Shaders\PostProcessing.fx
 		Assets\Shaders\Standard.fx = Assets\Shaders\Standard.fx
 	EndProjectSection
 EndProject
@@ -60,6 +61,8 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ModelImporter", "Tools\ModelImporter\ModelImporter.vcxproj", "{FE32B6E0-8E10-470D-ADDE-E52EC776342D}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "02_HelloModel", "VGP330\02_HelloModel\02_HelloModel.vcxproj", "{0D89A3AE-2BAD-4002-960E-BD55E43141A9}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "03_HelloPostProcessing", "VGP330\03_HelloPostProcessing\03_HelloPostProcessing.vcxproj", "{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -205,6 +208,14 @@ Global
 		{0D89A3AE-2BAD-4002-960E-BD55E43141A9}.Release|x64.Build.0 = Release|x64
 		{0D89A3AE-2BAD-4002-960E-BD55E43141A9}.Release|x86.ActiveCfg = Release|Win32
 		{0D89A3AE-2BAD-4002-960E-BD55E43141A9}.Release|x86.Build.0 = Release|Win32
+		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}.Debug|x64.ActiveCfg = Debug|x64
+		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}.Debug|x64.Build.0 = Debug|x64
+		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}.Debug|x86.ActiveCfg = Debug|Win32
+		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}.Debug|x86.Build.0 = Debug|Win32
+		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}.Release|x64.ActiveCfg = Release|x64
+		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}.Release|x64.Build.0 = Release|x64
+		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}.Release|x86.ActiveCfg = Release|Win32
+		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -228,6 +239,7 @@ Global
 		{022B9957-CFFB-4C73-80B5-3DF764A02A4A} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
 		{FE32B6E0-8E10-470D-ADDE-E52EC776342D} = {7DFDE892-2276-4C9A-AD1A-5FE63669912E}
 		{0D89A3AE-2BAD-4002-960E-BD55E43141A9} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
+		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E55777ED-DF71-4265-B889-BB1C61C80990}

@@ -7,6 +7,7 @@ C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\MeshBuilder.c
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\ModelIO.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\ModelIO.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\ModelManager.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\ModelManager.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\PixelShader.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\PixelShader.obj
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\PostProcessingEffect.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\PostProcessingEffect.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\Precompiled.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\Precompiled.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\RenderObject.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\RenderObject.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\RenderTarget.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\RenderTarget.obj
