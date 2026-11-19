@@ -12,6 +12,7 @@ namespace TurboEngine::Graphics
 	class Camera;
 	class RenderObject;
 	class RenderGroup;
+	class Texture;
 
 
 	class StandardEffect final
@@ -31,12 +32,15 @@ namespace TurboEngine::Graphics
 
 		void SetCamera(const Camera& camera);
 		void SetDirectionalLight(const DirectionalLight& directionalLight);
+		void SetShadowMap(const Texture& shadowMap);
+		void SetLightCamera(const Camera& lighCamera);
 
 	private:
 		struct TransformData
 		{
 			Math::Matrix4 wvp; 
 			Math::Matrix4 world;
+			Math::Matrix4 lwvp; 
 			Math::Vector3 viewPosition;
 			float padding = 0.0f;
 		};
@@ -47,8 +51,10 @@ namespace TurboEngine::Graphics
 			int useSpecMap = 1;
 			int useNormMap = 1;
 			int useBumpMap = 1;
+			int useShadowMap = 1;
 			float bumpWeight = 0.1f;
-			float padding[3] = { 0.0f };
+			float depthBias = 0.00003f;
+			float padding = { 0.0f };
 		};
 
 		using TransformBuffer = TypedConsstantBuffer<TransformData>;
@@ -69,6 +75,8 @@ namespace TurboEngine::Graphics
 
 		const Camera* mCamera = nullptr;
 		const DirectionalLight* mDirectionalLight = nullptr;
+		const Texture* mShadowMap = nullptr;
+		const Camera* mLightCamera = nullptr;
 		SettingsData mSettingsData;
 	};
 }
