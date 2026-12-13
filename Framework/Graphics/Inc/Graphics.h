@@ -29,3 +29,8 @@
 #include "ModelManager.h"
 #include "PostProcessingEffect.h"
 #include "ShadowEffect.h"
+#include "BlendState.h"
+#include "Terrian.h"
+#include "TerrianEffect.h"
+#include "GaussianBlurEffect.h"
+#include "BillBoardEffect.h"

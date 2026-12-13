@@ -11,7 +11,7 @@ namespace TurboEngine::Graphics
 	public:
 		enum class Format
 		{
-			RGBA_U8,
+			RGBA_UB,
 			RGBA_U32
 		};
 

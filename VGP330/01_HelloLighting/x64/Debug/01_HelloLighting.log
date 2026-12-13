@@ -1,1 +1,5 @@
-﻿  01_HelloLighting.vcxproj -> C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\01_HelloLighting.exe
+﻿  GameState.cpp
+  WinMain.cpp
+C:\Users\Rovan\Documents\VGP242\TurboEngine\VGP330\01_HelloLighting\GameState.cpp(54,61): error C2838: 'RGBA_U8': illegal qualified name in member declaration
+C:\Users\Rovan\Documents\VGP242\TurboEngine\VGP330\01_HelloLighting\GameState.cpp(54,61): error C2065: 'RGBA_U8': undeclared identifier
+  Generating Code...

@@ -4,14 +4,14 @@
 
 using namespace TurboEngine::Graphics;
 
-void PixelShader::Initialize(const std::filesystem::path& shaderPath)
+void PixelShader::Initialize(const std::filesystem::path& shaderPath, const char* entryPoint)
 {
 	auto device = GraphicsSystem::Get()->GetDevice();
 	DWORD shaderFlags = D3DCOMPILE_ENABLE_STRICTNESS | D3DCOMPILE_DEBUG;
 	ID3DBlob* shaderBlob = nullptr;
 	ID3DBlob* errorBlob = nullptr;
 
-	HRESULT hr = D3DCompileFromFile(shaderPath.wstring().c_str(), nullptr, nullptr, "PS", "ps_5_0", shaderFlags, 0, &shaderBlob, &errorBlob);
+	HRESULT hr = D3DCompileFromFile(shaderPath.wstring().c_str(), nullptr, nullptr, entryPoint, "ps_5_0", shaderFlags, 0, &shaderBlob, &errorBlob);
 
 	if (errorBlob != nullptr && errorBlob->GetBufferPointer() != nullptr)
 	{

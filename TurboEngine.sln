@@ -36,9 +36,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shaders", "Shaders", "{950A
 		Assets\Shaders\DoSomething.fx = Assets\Shaders\DoSomething.fx
 		Assets\Shaders\DoTexture.fx = Assets\Shaders\DoTexture.fx
 		Assets\Shaders\DoTransform.fx = Assets\Shaders\DoTransform.fx
+		Assets\Shaders\GaussianBlur.fx = Assets\Shaders\GaussianBlur.fx
 		Assets\Shaders\PostProcessing.fx = Assets\Shaders\PostProcessing.fx
 		Assets\Shaders\Shadow.fx = Assets\Shaders\Shadow.fx
 		Assets\Shaders\Standard.fx = Assets\Shaders\Standard.fx
+		Assets\Shaders\Terrian.fx = Assets\Shaders\Terrian.fx
 	EndProjectSection
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "03_HelloCube", "VGP242\03_HelloCube\03_HelloCube.vcxproj", "{3AC9E5EE-9A60-44CA-955C-DBB33DCDB477}"
@@ -66,6 +68,12 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "03_HelloPostProcessing", "VGP330\03_HelloPostProcessing\03_HelloPostProcessing.vcxproj", "{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "04_HelloShadow", "VGP330\04_HelloShadow\04_HelloShadow.vcxproj", "{BD635571-C208-4F29-9B44-3F88819BE166}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "05_HelloTerrian", "VGP330\05_HelloTerrian\05_HelloTerrian.vcxproj", "{B1B7B4E0-6804-43E4-AEDE-4BC84893691D}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "06_HelloGaussianBlur", "VGP330\06_HelloGaussianBlur\06_HelloGaussianBlur.vcxproj", "{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "07_BillBoardEffect", "VGP330\07_BillBoardEffect\07_BillBoardEffect.vcxproj", "{F9AB507E-7604-4AA9-8671-D15C148C2D80}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -227,6 +235,30 @@ Global
 		{BD635571-C208-4F29-9B44-3F88819BE166}.Release|x64.Build.0 = Release|x64
 		{BD635571-C208-4F29-9B44-3F88819BE166}.Release|x86.ActiveCfg = Release|Win32
 		{BD635571-C208-4F29-9B44-3F88819BE166}.Release|x86.Build.0 = Release|Win32
+		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D}.Debug|x64.ActiveCfg = Debug|x64
+		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D}.Debug|x64.Build.0 = Debug|x64
+		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D}.Debug|x86.ActiveCfg = Debug|Win32
+		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D}.Debug|x86.Build.0 = Debug|Win32
+		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D}.Release|x64.ActiveCfg = Release|x64
+		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D}.Release|x64.Build.0 = Release|x64
+		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D}.Release|x86.ActiveCfg = Release|Win32
+		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D}.Release|x86.Build.0 = Release|Win32
+		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}.Debug|x64.ActiveCfg = Debug|x64
+		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}.Debug|x64.Build.0 = Debug|x64
+		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}.Debug|x86.ActiveCfg = Debug|Win32
+		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}.Debug|x86.Build.0 = Debug|Win32
+		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}.Release|x64.ActiveCfg = Release|x64
+		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}.Release|x64.Build.0 = Release|x64
+		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}.Release|x86.ActiveCfg = Release|Win32
+		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}.Release|x86.Build.0 = Release|Win32
+		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Debug|x64.ActiveCfg = Debug|x64
+		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Debug|x64.Build.0 = Debug|x64
+		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Debug|x86.ActiveCfg = Debug|Win32
+		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Debug|x86.Build.0 = Debug|Win32
+		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Release|x64.ActiveCfg = Release|x64
+		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Release|x64.Build.0 = Release|x64
+		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Release|x86.ActiveCfg = Release|Win32
+		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -252,6 +284,9 @@ Global
 		{0D89A3AE-2BAD-4002-960E-BD55E43141A9} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
 		{6C9B2E87-A6DF-4F06-AB4B-5A15684AE9CA} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
 		{BD635571-C208-4F29-9B44-3F88819BE166} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
+		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
+		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
+		{F9AB507E-7604-4AA9-8671-D15C148C2D80} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E55777ED-DF71-4265-B889-BB1C61C80990}

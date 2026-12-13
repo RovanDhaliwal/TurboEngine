@@ -19,6 +19,13 @@ c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\graphic
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\debugui.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\constantbuffer.obj
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\camera.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\terrianeffect.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\terrian.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\shadoweffect.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\postprocessingeffect.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\gaussianblureffect.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\billboardeffect.obj
+c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\blendstate.obj
 c:\users\rovan\documents\vgp242\turboengine\x64\debug\graphics.lib
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\graphics.tlog\cl.command.1.tlog
 c:\users\rovan\documents\vgp242\turboengine\framework\graphics\x64\debug\graphics.tlog\cl.items.tlog

@@ -35,5 +35,7 @@ namespace TurboEngine::Graphics
 
 		// screen quad
 		static MeshPX CreateScreenQuadPX();
+
+		static MeshPX CreateSpriteQuad(float width, float height);
 	};
 }

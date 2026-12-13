@@ -1,6 +1,9 @@
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\BillBoardEffect.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\BillBoardEffect.obj
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\BlendState.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\BlendState.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\Camera.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\Camera.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\ConstantBuffer.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\ConstantBuffer.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\DebugUI.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\DebugUI.obj
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\GaussianBlurEffect.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\GaussianBlurEffect.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\GraphicsSystem.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\GraphicsSystem.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\MeshBuffer.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\MeshBuffer.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\MeshBuilder.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\MeshBuilder.obj
@@ -15,6 +18,8 @@ C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\Sampler.cpp;C
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\ShadowEffect.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\ShadowEffect.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\SimpleDraw.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\SimpleDraw.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\StandardEffect.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\StandardEffect.obj
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\Terrian.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\Terrian.obj
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\TerrianEffect.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\TerrianEffect.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\Texture.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\Texture.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\TextureManager.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\TextureManager.obj
 C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\Src\VertexShader.cpp;C:\Users\Rovan\Documents\VGP242\TurboEngine\Framework\Graphics\x64\Debug\VertexShader.obj
