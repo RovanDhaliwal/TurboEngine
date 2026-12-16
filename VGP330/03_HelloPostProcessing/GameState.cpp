@@ -42,7 +42,7 @@ void GameState::Initialize()
 	GraphicsSystem* gs = GraphicsSystem::Get();
 	const uint32_t screenWidth = gs->GetBackBufferWidth();
 	const uint32_t screenHeight = gs->GetBackBufferHeight();
-	mRenderTarget.Initialize(screenWidth, screenHeight, RenderTarget::Format::RGBA_U8);
+	mRenderTarget.Initialize(screenWidth, screenHeight, RenderTarget::Format::RGBA_UB);
 	
 	//mCombineTexture.Initialize(L"../../Assests/Textures/");
 }

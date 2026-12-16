@@ -1,4 +1,11 @@
-﻿  ModelImporter.vcxproj -> C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\ModelImporter.exe
+﻿  Main.cpp
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Tools\ModelImporter\Main.cpp(36,21): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Tools\ModelImporter\Main.cpp(79,75): warning C4474: 'printf' : too many arguments passed for format string
+      C:\Users\Rovan\Documents\VGP242\TurboEngine\Tools\ModelImporter\Main.cpp(79,75):
+      placeholders and their parameters expect 0 variadic arguments, but 1 were provided
+  
+C:\Users\Rovan\Documents\VGP242\TurboEngine\Tools\ModelImporter\Main.cpp(113,4): warning C4018: '<': signed/unsigned mismatch
+  ModelImporter.vcxproj -> C:\Users\Rovan\Documents\VGP242\TurboEngine\x64\Debug\ModelImporter.exe
   C:\Users\Rovan\Documents\VGP242\TurboEngine\External\assimp-5.2.5\bin\assimp-vc143-mt.dll
   C:\Users\Rovan\Documents\VGP242\TurboEngine\External\assimp-5.2.5\bin\assimp-vc143-mtd.dll
           2 file(s) copied.

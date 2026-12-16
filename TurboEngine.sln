@@ -32,6 +32,7 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shaders", "Shaders", "{950AE95B-9D4C-4744-A831-74AB818083F9}"
 	ProjectSection(SolutionItems) = preProject
 		Assets\Shaders\CellShader.fx = Assets\Shaders\CellShader.fx
+		Assets\Shaders\ComicShader.fx = Assets\Shaders\ComicShader.fx
 		Assets\Shaders\DoColor.fx = Assets\Shaders\DoColor.fx
 		Assets\Shaders\DoSomething.fx = Assets\Shaders\DoSomething.fx
 		Assets\Shaders\DoTexture.fx = Assets\Shaders\DoTexture.fx
@@ -74,6 +75,8 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "06_HelloGaussianBlur", "VGP330\06_HelloGaussianBlur\06_HelloGaussianBlur.vcxproj", "{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "07_BillBoardEffect", "VGP330\07_BillBoardEffect\07_BillBoardEffect.vcxproj", "{F9AB507E-7604-4AA9-8671-D15C148C2D80}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "08_HelloComicShader", "VGP330\08_HelloComicShader\08_HelloComicShader.vcxproj", "{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -259,6 +262,14 @@ Global
 		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Release|x64.Build.0 = Release|x64
 		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Release|x86.ActiveCfg = Release|Win32
 		{F9AB507E-7604-4AA9-8671-D15C148C2D80}.Release|x86.Build.0 = Release|Win32
+		{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B}.Debug|x64.ActiveCfg = Debug|x64
+		{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B}.Debug|x64.Build.0 = Debug|x64
+		{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B}.Debug|x86.ActiveCfg = Debug|Win32
+		{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B}.Debug|x86.Build.0 = Debug|Win32
+		{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B}.Release|x64.ActiveCfg = Release|x64
+		{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B}.Release|x64.Build.0 = Release|x64
+		{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B}.Release|x86.ActiveCfg = Release|Win32
+		{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -287,6 +298,7 @@ Global
 		{B1B7B4E0-6804-43E4-AEDE-4BC84893691D} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
 		{9519E9CC-4D44-49F4-9E7F-11F8C9C697D6} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
 		{F9AB507E-7604-4AA9-8671-D15C148C2D80} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
+		{BECAC522-5E7A-46F6-8A40-B83DA9B70D2B} = {D8E0C653-8BA7-45BD-A3E5-44C7C2060D46}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E55777ED-DF71-4265-B889-BB1C61C80990}

@@ -7,7 +7,7 @@ using namespace TurboEngine::Input;
 void GameState::Initialize()
 {
 	mCamera.SetPosition({ 0.0f, 1.0f, -3.0f });
-	mCamera.SetLookAt({ 0.0f, 0.0f, 0.0f });
+	mCamera.SetLookAt({ 0.0f, 2.0f, 0.0f });
 
 	mDirectionalLight.direction = Math::Normalize({ 1.0f, -1.0f, 1.0f });
 	mDirectionalLight.ambient = { 0.4f, 0.4f, 0.4f, 1.0f };
@@ -23,7 +23,7 @@ void GameState::Initialize()
 	mCharacter03.transform.position.x -= 2.5f;
 
 
-	std::filesystem::path shaderPath = L"../../Assets/Shaders/Standard.fx";
+	std::filesystem::path shaderPath = L"../../Assets/Shaders/CellShader.fx";
 	mStandardEffect.Initialize(shaderPath);
 	mStandardEffect.SetCamera(mCamera);
 	mStandardEffect.SetDirectionalLight(mDirectionalLight);

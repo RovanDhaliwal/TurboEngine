@@ -51,7 +51,7 @@ void GameState::Initialize()
 
 	// Initialize render target
 	const uint32_t size = 512;
-	mRenderTarget.Initialize(size, size, RenderTarget::Format::RGBA_U8);
+	mRenderTarget.Initialize(size, size, RenderTarget::Format::RGBA_UB);
 }
 void GameState::Terminate()
 {
